@@ -1,0 +1,3 @@
+Hello from Node fs demo!
+Appended line 1
+Appended line 2
